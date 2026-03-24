@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nicholas Hezel
 
-### Azure DevSecOps Engineer | Terraform IaC & Secure Azure Networking | AZ-500 Certified | Transitioning Security → DevSecOps
+### Azure DevSecOps Engineer | Terraform IaC & Secure Azure Networking | AZ-104 + AZ-500 Certified | Transitioning Security → DevSecOps
 
 ---
 
