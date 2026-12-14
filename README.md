@@ -1,59 +1,91 @@
 # 👋 Hi, I'm Nicholas Hezel
 
-### Azure DevSecOps Engineer | Terraform IaC & Secure Azure Networking | AZ-104 + AZ-500 Certified | Transitioning Security → DevSecOps
+
+# Security Engineer | Cloud Security, Identity & Threat Detection
+
+**CISSP | AZ-500 | SC-300 | AZ-104**
+
+Security Engineer with 7+ years of professional IT and cybersecurity experience across enterprise security engineering, cloud security, identity security, threat detection, and automation.
+
+Currently working in enterprise detection engineering, with previous experience in regulated financial services environments.
 
 ---
 
-## ☁️ Cloud & Infrastructure Engineering
+## ☁️ Cloud & Identity Security
 
-Production-focused cloud engineering with an emphasis on **secure Azure architecture, infrastructure as code, and DevSecOps automation**.
+Focused on designing, securing, and automating enterprise cloud environments.
 
-My background is in **security engineering**, working with tools such as Microsoft Defender, CrowdStrike, Splunk, and Cribl.  
-I’m currently expanding deeper into **cloud infrastructure and DevOps engineering**, building hands-on projects around:
+- Microsoft Azure, AWS, and GCP
+- Microsoft Entra ID and identity governance
+- Cloud Security Posture Management (CSPM)
+- Cloud security remediation
+- RBAC and least-privilege architecture
+- Application identities and secrets management
+- Secure Azure networking and private connectivity
+- Terraform and Infrastructure as Code (IaC)
 
-- Azure networking architecture
-- Terraform infrastructure automation
-- Secure DevOps pipelines
-- Identity & governance
-- Hybrid / multi-cloud networking
+---
 
-The goal: **design and automate secure cloud environments at enterprise scale.**
+## 🛡️ Detection & Security Engineering
+
+- Enterprise threat detection and threat hunting
+- Detection-as-Code and CI/CD
+- Security telemetry analysis and correlation
+- SIEM, EDR, and NDR engineering
+- MITRE ATT&CK coverage analysis
+- Security automation and incident response
 
 ---
 
 ## 🛠️ Core Technologies
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+### Cloud & Infrastructure
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge)
 ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge)
 
-Security & Observability
+### Security Platforms
 
-![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-E01F3D?style=for-the-badge&logo=crowdstrike&logoColor=white)
+![Elastic](https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-0078D4?style=for-the-badge)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge)
+![CrowdStrike](https://img.shields.io/badge/CrowdStrike-E01F3D?style=for-the-badge)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+
+### Engineering & Automation
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge)
 
 ---
 
-## 🎯 Current Focus
+## 📂 Personal Engineering Projects
 
-- Azure networking architecture
-- Terraform infrastructure modules
-- Azure DevOps pipeline automation
-- Cloud security engineering
-- Building real-world cloud lab environments
+Currently building and documenting hands-on projects focused on:
+
+- Azure Zero Trust architecture
+- Secure multi-cloud Terraform infrastructure
+- Private endpoints and DNS architecture
+- Cloud identity and access governance
+- Automated security control validation
+- Detection-as-Code workflows
 
 ---
 
 ## 📜 Certifications
 
-- Microsoft AZ-500 — Azure Security Engineer Associate
-- Microsoft AZ-104 — Azure Administrator Associate
-- Preparing for:
-  - AZ-700 — Azure Networking Engineer
+- ISC2 Certified Information Systems Security Professional (CISSP)
+- Microsoft Azure Security Engineer Associate (AZ-500)
+- Microsoft Identity and Access Administrator Associate (SC-300)
+- Microsoft Azure Administrator Associate (AZ-104)
+
 
 ---
 
